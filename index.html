@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Primer Sitio Web</h1>
+        <p>Bienvenido a mi página personal.</p>
+    </header>
+
+    <section>
+        <h2>Sobre Mí</h2>
+        <p>Mi nombre es Anderson Paul Castro Rodríguez, tengo 23 años y soy tecnólogo en mercadeo. Actualmente me encuentro
+        estudiando un técnico en procesos industriales, lo que complementa mi formación y me permite ampliar mis competencias en
+        el ámbito productivo.
+        
+        Vivo en el barrio La Arboleda y cuento con seis meses de experiencia en el sector bancario, específicamente en el Banco
+        Davivienda, donde desarrollé habilidades en servicio al cliente, manejo de información y procesos financieros básicos.
+        
+        Me considero una persona colaborativa, responsable y orientada al trabajo en equipo, ya que disfruto ayudar a los demás
+        y aportar al logro de los objetivos comunes.</p>
+        
+        <img src="https://via.placeholder.com/200" alt="Foto personal">
+        <p>Sígueme en mis redes sociales:</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a> |
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </section>
+
+    <section>
+        <h2>Mis Hobbies</h2>
+        <ul>
+            <li>Leer libros</li>
+            <li>Programar</li>
+            <li>Jugar fútbol</li>
+        </ul>
+
+        <h2>Tareas Prioritarias</h2>
+        <ol>
+            <li>Estudiar HTML y CSS</li>
+            <li>Practicar ejercicios de JavaScript</li>
+            <li>Preparar proyectos personales</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Mi Horario Semanal</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Día</th>
+                    <th>Actividad</th>
+                    <th>Hora</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Estudiar Programación</td>
+                    <td>2 horas</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>Ejercicio</td>
+                    <td>1 hora</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>Proyecto personal</td>
+                    <td>3 horas</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Contacto</h2>
+
+        <form id="contactForm">
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" id="correo" required>
+
+            <label>Motivo del contacto:</label>
+            <textarea id="motivo" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
